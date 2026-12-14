@@ -1,0 +1,6 @@
+{
+  "name": "DEAD ZONE: LAST SURVIVOR",
+  "description": "لعبة تصويب وأكشن ثلاثية الأبعاد واقعية في منطقة عسكرية مهجورة مع ذكاء اصطناعي متقدم وتحكم كامل باللمس.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
